@@ -1,10 +1,4 @@
-// ─────────────────────────────────────────────────────────────
-// All visible content for Muhammad Khan's portfolio.
-// Edit this file only — no code changes needed to update the site.
-// Wording is kept short and simple. Every fact below comes from
-// the resume (MUHAMMAD_KHAN_RESUME.pdf, Nov 2026). The three
-// GitHub project links were checked and return 200 (6 Dec 2026).
-// ─────────────────────────────────────────────────────────────
+
 
 import muetLogo from '../assets/muet-logo.png'
 import njvLogo from '../assets/njv-logo.png'
@@ -26,12 +20,7 @@ export const profile = {
   github: 'https://github.com/muhammadkhan-dev-code',
   githubUsername: 'muhammadkhan-dev-code',
   linkedin: 'https://www.linkedin.com/in/muhammad-khan-9b907b260/',
-  // Paste your Calendly or Cal.com link here to use it for "Schedule a
-  // Meeting". Leave empty and the button emails a meeting request instead.
-  // Frontend-only for now: the contact form sends by email. When you
-  // connect a backend later, paste its URL here (for example
-  // 'https://your-backend.onrender.com') and the form will save
-  // messages to it instead. Leave empty until then.
+
   backendUrl: '',
   scheduling: '',
   resume: '/MUHAMMAD_KHAN_RESUME.pdf',
@@ -158,8 +147,6 @@ export const certifications = [
 ]
 
 // Icons for the tech shown on each project card in Latest Work.
-// Same sources as the Skills icons: Devicon brand logos, or a
-// Lucide icon key ('cloud', 'scan', 'youtube') where there is none.
 export const techIcons = {
   'React': `${DEVICON}/react/react-original.svg`,
   'React.js': `${DEVICON}/react/react-original.svg`,

@@ -36,10 +36,6 @@ import {
   techIcons,
 } from './data/portfolio.js'
 
-/* Colour combination: deep navy ink (#0C1B2E) + royal blue accent
-   (#1D4ED8 light / #93C5FD dark). Everything else is black, white,
-   and grey. Navy is used for main buttons and headings; blue for
-   links, the role line, and focus rings. */
 
 // Live clock in Muhammad's timezone (Asia/Karachi, PKT)
 function useLocalTime() {
