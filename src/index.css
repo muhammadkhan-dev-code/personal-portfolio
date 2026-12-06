@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-neutral-900 antialiased;
+  /* Body font: Plus Jakarta Sans — clean, modern, easy to read. */
+  font-family: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark body {
+  @apply bg-neutral-950 text-neutral-100;
+}
+
+/* Headings: Sora — a sharper, more elegant display font.
+   Colour: deep navy ink (#0C1B2E) in light mode, near-white in dark mode. */
+h1, h2, h3 {
+  font-family: 'Sora', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  color: #0c1b2e;
+}
+.dark h1, .dark h2, .dark h3 {
+  color: #f8fafc;
+}
+
+/* Colour combination: deep navy ink + royal blue accent (#1D4ED8
+   light / #93C5FD dark). Everything else is black, white, and grey.
+   Navy is used for main buttons; blue for links, the role line,
+   and focus rings. */
+::selection {
+  background: #1d4ed8;
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* Gentle fade-in for the hero only — no other animation. */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+  animation: fade-in 0.5s ease-out both;
+}
+
+/* Hide scrollbars on the bottom nav */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
