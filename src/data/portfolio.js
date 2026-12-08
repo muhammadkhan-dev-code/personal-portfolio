@@ -107,34 +107,40 @@ export const skills = [
 ]
 
 export const skillGroups = [
-  { group: 'AI / ML', items: [
-    { name: 'Python', icon: `${DEVICON}/python/python-original.svg` },
-    { name: 'Machine Learning', icon: 'brain' },
-    { name: 'Deep Learning', icon: 'network' },
-    { name: 'PyTorch', icon: `${DEVICON}/pytorch/pytorch-original.svg` },
-    { name: 'TensorFlow', icon: `${DEVICON}/tensorflow/tensorflow-original.svg` },
-    { name: 'CNNs', icon: 'layers' },
-    { name: 'NLP', icon: 'languages' },
-    { name: 'Agentic AI', icon: 'bot' },
-  ] },
-  { group: 'Web', items: [
-    { name: 'React.js', icon: `${DEVICON}/react/react-original.svg` },
-    { name: 'Tailwind CSS', icon: `${DEVICON}/tailwindcss/tailwindcss-original.svg` },
-    { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
-    { name: 'Express.js', icon: `${DEVICON}/express/express-original.svg` },
-    { name: 'FastAPI', icon: `${DEVICON}/fastapi/fastapi-original.svg` },
-    { name: 'JavaScript', icon: `${DEVICON}/javascript/javascript-original.svg` },
-  ] },
-  { group: 'Data, Cloud & Tools', items: [
-    { name: 'MongoDB', icon: `${DEVICON}/mongodb/mongodb-original.svg` },
-    { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` },
-    { name: 'SQL', icon: 'database' },
-    { name: 'Git', icon: `${DEVICON}/git/git-original.svg` },
-    { name: 'GitHub', icon: `${DEVICON}/github/github-original.svg` },
-    { name: 'Cloudinary', icon: 'cloud' },
-    { name: 'Vercel', icon: `${DEVICON}/vercel/vercel-original.svg` },
-    { name: 'AWS', icon: `${DEVICON}/amazonwebservices/amazonwebservices-original.svg` },
-  ] },
+  {
+    group: 'AI / ML', items: [
+      { name: 'Python', icon: `${DEVICON}/python/python-original.svg` },
+      { name: 'Machine Learning', icon: 'brain' },
+      { name: 'Deep Learning', icon: 'network' },
+      { name: 'PyTorch', icon: `${DEVICON}/pytorch/pytorch-original.svg` },
+      { name: 'TensorFlow', icon: `${DEVICON}/tensorflow/tensorflow-original.svg` },
+      { name: 'CNNs', icon: 'layers' },
+      { name: 'NLP', icon: 'languages' },
+      { name: 'Agentic AI', icon: 'bot' },
+    ]
+  },
+  {
+    group: 'Web', items: [
+      { name: 'React.js', icon: `${DEVICON}/react/react-original.svg` },
+      { name: 'Tailwind CSS', icon: `${DEVICON}/tailwindcss/tailwindcss-original.svg` },
+      { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+      { name: 'Express.js', icon: `${DEVICON}/express/express-original.svg` },
+      { name: 'FastAPI', icon: `${DEVICON}/fastapi/fastapi-original.svg` },
+      { name: 'JavaScript', icon: `${DEVICON}/javascript/javascript-original.svg` },
+    ]
+  },
+  {
+    group: 'Data, Cloud & Tools', items: [
+      { name: 'MongoDB', icon: `${DEVICON}/mongodb/mongodb-original.svg` },
+      { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` },
+      { name: 'SQL', icon: 'database' },
+      { name: 'Git', icon: `${DEVICON}/git/git-original.svg` },
+      { name: 'GitHub', icon: `${DEVICON}/github/github-original.svg` },
+      { name: 'Cloudinary', icon: 'cloud' },
+      { name: 'Vercel', icon: `${DEVICON}/vercel/vercel-original.svg` },
+      { name: 'AWS', icon: `${DEVICON}/amazonwebservices/amazonwebservices-original.svg` },
+    ]
+  },
 ]
 
 export const certifications = [
@@ -167,8 +173,8 @@ export const techIcons = {
 
 export const projects = [
   {
-    name: 'KNEE-OAI — Knee Osteoarthritis Detection',
-    short: 'KNEE-OAI',
+    name: 'KNEEO-AI — Knee Osteoarthritis Detection',
+    short: 'KNEEO-AI',
     tag: 'Final Year Project',
     category: 'AI & ML',
     period: '2026',
@@ -188,7 +194,7 @@ export const projects = [
     short: 'CreditWise',
     tag: 'Machine Learning',
     category: 'AI & ML',
-    period: '2025',
+    period: '2026',
     icon: 'trending-up',
     highlights: [
       'Predicts loan approval from 1,000 past applications.',

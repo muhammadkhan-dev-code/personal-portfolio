@@ -62,7 +62,6 @@ function Pill({ children }) {
 }
 
 // Skills with their real brand icon. Brand icons come from Devicons
-// (full-colour SVGs); skills with no brand logo use a Lucide icon.
 const CONCEPT_ICONS = {
   brain: Brain,
   network: Network,
@@ -143,7 +142,6 @@ function LinkedinIcon({ className = 'h-5 w-5' }) {
   )
 }
 
-/* ── App ───────────────────────────────────────────────── */
 
 const NAV = [
   ['Home', '#home'],
